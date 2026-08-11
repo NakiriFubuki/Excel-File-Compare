@@ -1,0 +1,22 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+.idea/
+.vscode/
+*.log
+
+# Runtime uploads & generated outputs (keep folders via .htaccess)
+uploads/*
+!uploads/.htaccess
+outputs/*
+!outputs/.htaccess
+
+# Local secrets / samples with private data
+*.env
+.env.*
+uploads/test_*.xlsx
+uploads/*Order*
+uploads/*Income*
