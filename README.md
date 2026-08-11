@@ -7,6 +7,14 @@ Column letters and worksheets are **user-configurable** — no hard-coded Excel 
 
 ---
 
+## 🎬 **Project Demo Video**
+
+📺 Watch the full demo (upload files, map columns, compare & download):
+
+👉 **[Watch on Google Drive](https://drive.google.com/file/d/1fV6taeau5zhm1wTwwKfXfkrSRYSG7fTd/view?usp=sharing)**
+
+---
+
 ## ✨ **Features**
 
 - 📁 **Flexible uploads** — Accepts `.xlsx` and `.csv` for both Orders and Income files  
